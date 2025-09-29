@@ -1,0 +1,89 @@
+/*
+Headings, links, logo = "Baloo 2"
+all other fonts = "Quicksand"
+
+*/
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #c92a2a;
+  padding: 20px;
+}
+.logo-text {
+  font-weight: 700;
+  font-size: 32px;
+  color: #ffd43b;
+  width: 100px;
+  line-height: 0.75;
+  text-indent: 20%;
+}
+.nav-menu-items {
+  display: flex;
+}
+.nav-menu-items li {
+  padding: 0 25px;
+  list-style: none;
+  font-family: "Baloo 2";
+}
+.nav-menu-items a {
+  text-decoration: none;
+  color: #ffd43b;
+}
+.quicksand-font {
+  font-family: "Quicksand";
+}
+.baloo-font {
+  font-family: "Baloo 2";
+}
+
+.about-me {
+  text-align: center;
+  margin: 20px 0px;
+}
+
+.bob-container {
+  background-color: #f8f9fa;
+  display: flex;
+  width: 50%;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  margin-left: 25%;
+  margin-bottom: 20px;
+}
+.bob-img {
+  height: 300px;
+}
+
+.member-bio {
+  line-height: 1.5;
+}
+.member-card {
+  width: 30%;
+  background-color: #f8f9fa;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+.member-photo {
+  width: 150px;
+}
+.member-name,
+.member-title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.member-bio {
+  line-height: 1.5;
+}
+.contact {
+  background-color: #f8f9fa;
+}

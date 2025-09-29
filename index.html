@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bobs Burgers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation-->
+    <header>
+      <nav>
+        <div class="nav-left">
+          <p class="logo-text baloo-font">Bob's Burgers</p>
+        </div>
+        <div class="nav-right">
+          <ul class="nav-menu-items">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Burgers</a></li>
+            <li><a href="#">Meat the team</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <h1 class="about-me baloo-font">About Me</h1>
+    <section class="burger-bob bob-container">
+      <div class="container-left">
+        <img
+          src="https://static.wikitide.net/greatcharacterswiki/thumb/b/b9/Bob_Belcher_Profile_Base.png/800px-Bob_Belcher_Profile_Base.png"
+          class="bob-img"
+        />
+      </div>
+      <div class="container-right">
+        <p class="member-bio quicksand-font">
+          Hi. I’m Bob Belcher. I make burgers. Good ones. At least, I think so.
+          I own and run Bob’s Burgers, a small, family-owned restaurant where I
+          spend most of my time trying to create the perfect burger… while
+          keeping the grill from catching fire (again). I believe in fresh
+          ingredients, handcrafted patties, and terrible puns (my kids handle
+          most of those, unfortunately). I may not be the flashiest chef, but I
+          care about every bun, every pickle, every sesame seed. When I’m not
+          flipping burgers, I’m probably: Listening to my kids come up with
+          questionable burger-of-the-day ideas Trying to stop my wife, Linda,
+          from singing too loudly in the restaurant Pretending I’m not secretly
+          proud of my burger art If you love burgers as much as I do, come by
+          the restaurant. Or don’t. But you should. Because… burgers. —Bob
+        </p>
+      </div>
+    </section>
+
+    <!--Contact us-->
+    <section class="contact">
+      <form action="#">
+        <h2>Let's *Meat Up</h2>
+        <p>
+          Need to talk burgers, business, or butts (Tina wrote that last one)?
+          Drop us a line. We might answer—unless we’re flipping patties.
+        </p>
+        <label for="fName">First Name</label>
+        <input type="text" id="fName" />
+        <br />
+        <label for="lName">Last Name</label>
+        <input type="text" name="lName" id="lName" />
+        <br />
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" />
+        <br />
+        <label for="message" id="message">Message</label>
+        <textarea placeholder="Leave a message after the tone -Gene"></textarea>
+      </form>
+    </section>
+  </body>
+</html>
